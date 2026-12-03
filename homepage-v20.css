@@ -20,3 +20,35 @@
 @media(max-width:850px){.product-grid.glope-carousel>.product-card.glope-slide{flex-basis:min(82%,360px)}}
 @media(max-width:480px){.product-grid.glope-carousel>.product-card.glope-slide{flex-basis:88%}.glope-carousel-controls{justify-content:center}}
 @media(prefers-reduced-motion:reduce){.topline-track{animation:none;width:100%;justify-content:center}.topline-copy[aria-hidden="true"]{display:none}.product-grid.glope-carousel{scroll-behavior:auto}.glope-carousel-controls button{transition:none}}
+
+
+/* Phase 1.1 — compact mobile treatment for Why GLOPE + Product Details */
+@media(max-width:600px){
+  .why-glope{padding:34px 0 30px}
+  .why-head{margin-bottom:22px;gap:12px}
+  .why-head>div{min-width:0}
+  .why-head h2{font-size:clamp(30px,8.5vw,42px);line-height:1.04;margin:8px 0}
+  .why-head>p{font-size:13px;line-height:1.55;margin:8px 0 0}
+  .why-grid{grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .why-grid article{grid-template-columns:1fr;gap:8px;padding:16px 13px;min-width:0}
+  .why-grid article>b{font-size:17px;line-height:1;color:var(--gold)}
+  .why-grid h3{font-size:17px;line-height:1.2;margin:0 0 6px}
+  .why-grid p{font-size:11px;line-height:1.5}
+  .product-details{margin-top:12px;grid-template-columns:1fr}
+  .product-details-copy{padding:22px 18px;border-right:0;border-bottom:1px solid #dbc9a9}
+  .product-details-copy h3{font-size:clamp(27px,7.5vw,34px);line-height:1.06;margin:5px 0 9px}
+  .product-details-copy>p:last-child{font-size:12px;line-height:1.5;margin:0}
+  .details-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .details-list div{padding:13px 14px;border-bottom:1px solid #dbc9a9;min-width:0}
+  .details-list div:nth-child(odd){border-right:1px solid #dbc9a9}
+  .details-list div:nth-child(even){border-right:0}
+  .details-list div:nth-last-child(-n+2){border-bottom:0}
+  .details-list span{font-size:9px;letter-spacing:1px;margin-bottom:5px}
+  .details-list strong{font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+  .why-grid article{padding:13px 10px}
+  .why-grid h3{font-size:15px}
+  .why-grid p{font-size:10.5px}
+  .details-list div{padding:12px 10px}
+}
